@@ -3,35 +3,84 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DIDI DESIGN</title>
+    <title>DIDI DESIGN | Virtual Interactive Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-    <header>
+    <header class="site-header">
         <nav>
             <div class="logo">DIDI DESIGN</div>
             <ul>
-                <li><a href="#">ABOUT</a></li>
-                <li><a href="#">COLLECTION</a></li>
-                <li><a href="#">SHOP</a></li>
-                <li><a href="#">CONTACT</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#event">Event</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <section class="hero">
-        <video autoplay muted loop class="background-video">
-            <source src="your-video.mp4" type="video/mp4">
-        </video>
-        <div class="overlay"></div>
-        <div class="hero-content">
-            <h1>DIDI DESIGN</h1>
-            <h2>STYLE UNVEILED: A FUSION OF CULTURE & FASHION</h2>
-            <p>JUNE 14TH, 2025 | 7:00 PM - 10:00 PM</p>
-            <a href="#" class="cta-button">BUY TICKET</a>
-        </div>
-    </section>
+    <main>
+        <section class="hero" id="experience">
+            <div class="aurora"></div>
+            <div class="overlay"></div>
+            <div class="hero-content">
+                <h1>Virtual Interactive Runway</h1>
+                <p>Explore textile stories, designer highlights, and immersive fashion rooms in one digital world.</p>
+                <div class="actions">
+                    <button id="enter-experience" class="cta-button">Enter Experience</button>
+                    <button id="toggle-theme" class="ghost-button" aria-pressed="false">Switch Ambient Mode</button>
+                </div>
+            </div>
+            <div class="quick-stats" aria-label="Live virtual show statistics">
+                <article>
+                    <h2 id="active-viewers">1,284</h2>
+                    <p>Active Viewers</p>
+                </article>
+                <article>
+                    <h2 id="looks-unlocked">24</h2>
+                    <p>Looks Unlocked</p>
+                </article>
+                <article>
+                    <h2 id="countries-joined">42</h2>
+                    <p>Countries Joined</p>
+                </article>
+            </div>
+        </section>
 
+        <section class="virtual-stage section-card" id="gallery">
+            <div class="section-copy">
+                <h2>360° Virtual Stage</h2>
+                <p>Tap the hotspots to discover inspiration behind each collection piece. Every click reveals a creative note from our team.</p>
+            </div>
+            <div class="stage-scene" role="region" aria-label="Interactive stage scene">
+                <button class="hotspot" style="--x: 20%; --y: 28%;" data-title="Silk Horizon" data-description="A flowing set inspired by sunrise gradients and hand-dyed silk techniques.">1</button>
+                <button class="hotspot" style="--x: 73%; --y: 35%;" data-title="Urban Echo" data-description="Structured tailoring with metallic trims, inspired by city skylines after rain.">2</button>
+                <button class="hotspot" style="--x: 48%; --y: 67%;" data-title="Roots Reimagined" data-description="Traditional motifs transformed into modern prints for movement and comfort.">3</button>
+                <div class="scene-message" id="scene-message" aria-live="polite">Select a hotspot to begin the virtual tour.</div>
+            </div>
+        </section>
+
+        <section class="event-timer section-card" id="event">
+            <div class="section-copy">
+                <h2>Live Event Countdown</h2>
+                <p>Join us online for the next premiere and interact with stylists in real time.</p>
+            </div>
+            <div class="countdown" aria-label="Countdown to virtual event">
+                <div><span id="days">00</span><small>Days</small></div>
+                <div><span id="hours">00</span><small>Hours</small></div>
+                <div><span id="minutes">00</span><small>Minutes</small></div>
+                <div><span id="seconds">00</span><small>Seconds</small></div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <p>Ready to collaborate? <a href="mailto:hello@dididesign.com">hello@dididesign.com</a></p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
